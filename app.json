@@ -22,15 +22,15 @@
       "description": "Setting this to ANYTHING will enable webhooks when in env mode",
       "value": "ANYTHING"
     },
-    "APP_ID": {
+    "APP_ID": {28874393}
       "description": "Get this value from https://my.telegram.org",
       "value": ""
     },
-    "API_HASH": {
+    "API_HASH": {b75001191909efeabb3355ebb78323b7}
       "description": "Get this value from https://my.telegram.org",
       "value": ""
     },
-    "TG_BOT_TOKEN": {
+    "TG_BOT_TOKEN": {2143562935:AAF96SiBaBFC6peCISBf2h5_FUwmDAgqb50}
       "description": "get this value from @BotFather",
       "value": ""
     },
